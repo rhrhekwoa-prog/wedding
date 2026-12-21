@@ -16,7 +16,7 @@
 <meta property="og:url" content="https://rhrhekwoa-prog.github.io/wedding/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Herr+Von+Muellerhoff&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Ms+Madi&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#efece8,#121110);--card:light-dark(#fffdfb,#1c1a19);--ink:light-dark(#2b2826,#eee9e4);--sub:light-dark(#77706b,#a8a09a);--line:light-dark(#ebe5df,#2e2a28);--rose:light-dark(#c4737f,#e39aa5);--blush:light-dark(#f6e9e8,#2a2022);--sage:light-dark(#8e9c8a,#9fb09b);--paper:light-dark(#fdfcfa,#1c1a19);--tone:light-dark(#f6f4f0,#221f1d);--box:light-dark(rgb(246 233 232/.5),rgb(52 40 42/.55))}
@@ -54,8 +54,8 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--rose);outline-offse
 .hv{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:max(34px,env(safe-area-inset-top)) 20px 30px;color:#fff;text-align:center;pointer-events:none;text-shadow:0 1px 12px rgb(0 0 0/.25)}
 .hn{font:500 16px/1 "Cormorant Garamond",serif;letter-spacing:.32em;text-transform:uppercase;padding-left:.32em}
 .tw{width:min(96%,430px);overflow:visible}
-.tw text{font-family:"Herr Von Muellerhoff",cursive;fill:#fff;font-size:120px}
-.tw .ln{fill:none;stroke:#fff;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
+.tw text{font-family:"Ms Madi",cursive;fill:#fff;font-size:104px}
+.tw .ln{fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
 .tw .mr{transform-box:fill-box;transform:translateX(-101%)}
 .go .tw .s1{animation:draw .8s .3s ease-out forwards}.go .tw .m1{animation:wipe 1.9s .9s cubic-bezier(.5,.1,.4,1) forwards}
 .go .tw .hr{animation:draw 1s 2.1s ease-in-out forwards}.go .tw .s2{animation:draw .9s 2.8s ease-out forwards}
@@ -81,12 +81,13 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--rose);outline-offse
     <svg class="tw" viewBox="0 0 440 170" role="img" aria-label="with love">
       <defs>
         <linearGradient id="fd"><stop offset="0" stop-color="#fff"/><stop offset=".85" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-        <mask id="mk1" maskUnits="userSpaceOnUse" x="-100" y="-100" width="700" height="400"><rect class="mr m1" x="80" y="0" width="340" height="170" fill="url(#fd)"/></mask>
+        <mask id="mk1" maskUnits="userSpaceOnUse" x="-100" y="-100" width="700" height="400"><rect class="mr m1" x="60" y="0" width="360" height="170" fill="url(#fd)"/></mask>
+        <filter id="thin" x="-5%" y="-20%" width="110%" height="140%"><feMorphology operator="erode" radius="1"/></filter>
       </defs>
-      <path class="ln s1" pathLength="1" d="M8 118 C 36 112, 62 122, 98 115"/>
-      <text y="120" mask="url(#mk1)"><tspan x="94">with l</tspan><tspan x="292">ve</tspan></text>
-      <path class="ln hr" pathLength="1" d="M278 120 C 271 114, 263 108, 264 100 C 265 93, 273 91, 277 98 C 280 92, 287 90, 290 96 C 293 102, 287 111, 278 120"/>
-      <path class="ln s2" pathLength="1" d="M344 111 C 372 119, 404 108, 434 114"/>
+      <path class="ln s1" pathLength="1" d="M6 118 C 32 111, 56 123, 86 115"/>
+      <g mask="url(#mk1)"><text y="118" transform="translate(21 0) skewX(-10)" filter="url(#thin)"><tspan x="81">with l</tspan><tspan x="298">ve</tspan></text></g>
+      <path class="ln hr" pathLength="1" d="M280 118 C 273 111, 265 106, 265 98 C 265 91, 273 88, 278 94 C 280 89, 287 87, 291 93 C 294 99, 288 109, 280 118"/>
+      <path class="ln s2" pathLength="1" d="M355 113 C 382 120, 408 108, 436 115"/>
     </svg>
     <div><div class="hd">2027.04.17</div><div class="dots" id="dots"></div></div>
   </div>
@@ -300,7 +301,7 @@ const copy=async(s,m)=>{try{await navigator.clipboard.writeText(s);toast(m)}catc
 
 /* hero writing */
 {const go=()=>document.querySelector('.hero').classList.add('go');
- const f=document.fonts?document.fonts.load('120px "Herr Von Muellerhoff"'):Promise.resolve();
+ const f=document.fonts?document.fonts.load('104px "Ms Madi"'):Promise.resolve();
  Promise.race([f,new Promise(r=>setTimeout(r,1800))]).then(go,go);}
 
 /* main photo crossfade */

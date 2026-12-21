@@ -3,8 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>모바일 청첩장</title>
+<title>서영욱 ♥ 조민희 결혼합니다</title>
 <meta name="claude:search" content="A Korean mobile wedding invitation page with a full-screen main photo, greeting, calendar with a D-day countdown, photo gallery, venue directions with map links, copyable gift account numbers, and a guestbook where visitors leave congratulation messages. Minimal white and dusty-rose design with Korean serif type. Also known as a wedding e-invite or digital invitation card.">
+<meta name="description" content="2027년 5월 15일 토요일 오후 12시 30분 · 라온웨딩홀">
+<meta property="og:type" content="website">
+<meta property="og:title" content="서영욱 ♥ 조민희 결혼합니다">
+<meta property="og:description" content="2027년 5월 15일 토요일 오후 12시 30분 · 라온웨딩홀">
+<meta property="og:image" content="https://rhrhekwoa-prog.github.io/wedding/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://rhrhekwoa-prog.github.io/wedding/">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
@@ -45,7 +54,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--rose);outline-offse
   </div>
   <div class="cap">
     <div class="date">2027 . 05 . 15</div>
-    <div class="names">김민준<i>&amp;</i>이서연</div>
+    <div class="names">서영욱<i>&amp;</i>조민희</div>
     <div class="place">2027년 5월 15일 토요일 오후 12시 30분 · 라온웨딩홀</div>
   </div>
 </section>
@@ -63,8 +72,8 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--rose);outline-offse
   <h2>소중한 분들을 초대합니다</h2>
   <p>서로 다른 길을 걸어온 두 사람이<br>이제 같은 길을 함께 걸어가려 합니다.<br><br>저희의 새로운 시작을<br>따뜻한 마음으로 축복해 주시면<br>더없는 기쁨으로 간직하겠습니다.</p>
   <div class="parents">
-    <div>김OO · 박OO <small>의 아들</small> <b>민준</b></div>
-    <div>이OO · 최OO <small>의 딸</small> <b>서연</b></div>
+    <div>서OO · OOO <small>의 아들</small> <b>영욱</b></div>
+    <div>조OO · OOO <small>의 딸</small> <b>민희</b></div>
   </div>
   <button class="contact" id="openContact">연락하기</button>
 </section>
@@ -78,8 +87,8 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--rose);outline-offse
 </style>
 <section style="padding-top:0">
   <div class="duo">
-    <div><div class="ph"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>신랑 사진</span></div><p><small>신랑</small><b>김민준</b></p></div>
-    <div><div class="ph"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>신부 사진</span></div><p><small>신부</small><b>이서연</b></p></div>
+    <div><div class="ph"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>신랑 사진</span></div><p><small>신랑</small><b>서영욱</b></p></div>
+    <div><div class="ph"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>신부 사진</span></div><p><small>신부</small><b>조민희</b></p></div>
   </div>
 </section>
 
@@ -222,7 +231,7 @@ footer{padding:28px;text-align:center;font-size:13px;color:var(--sub);border-top
   <div class="msgs" id="gbList"></div>
   <button class="more" id="gbMore" hidden>더보기</button>
 </section>
-<footer>민준 &amp; 서연 · 2027.05.15</footer>
+<footer>영욱 &amp; 민희 · 2027.05.15</footer>
 </main>
 
 <style>
@@ -246,9 +255,9 @@ dialog .close{margin-top:16px;width:100%;border:0;border-radius:12px;background:
 <script>
 {
 const W={date:new Date(2027,4,15,12,30),venue:'라온웨딩홀',addr:'서울특별시 OO구 OO로 123',
- accounts:{'신랑측 계좌번호':[['신랑','김민준','OO은행','000-0000-0000-00'],['신랑 아버지','김OO','OO은행','000-000000-00-000'],['신랑 어머니','박OO','OO은행','0000-000-000000']],
-           '신부측 계좌번호':[['신부','이서연','OO은행','000-0000-0000-00'],['신부 아버지','이OO','OO은행','000-000000-00-000'],['신부 어머니','최OO','OO은행','0000-000-000000']]},
- people:[['신랑','김민준','010-0000-0000'],['신랑 아버지','김OO','010-0000-0000'],['신랑 어머니','박OO','010-0000-0000'],['신부','이서연','010-0000-0000'],['신부 아버지','이OO','010-0000-0000'],['신부 어머니','최OO','010-0000-0000']],
+ accounts:{'신랑측 계좌번호':[['신랑','서영욱','OO은행','000-0000-0000-00'],['신랑 아버지','서OO','OO은행','000-000000-00-000'],['신랑 어머니','OOO','OO은행','0000-000-000000']],
+           '신부측 계좌번호':[['신부','조민희','OO은행','000-0000-0000-00'],['신부 아버지','조OO','OO은행','000-000000-00-000'],['신부 어머니','OOO','OO은행','0000-000-000000']]},
+ people:[['신랑','서영욱','010-0000-0000'],['신랑 아버지','서OO','010-0000-0000'],['신랑 어머니','OOO','010-0000-0000'],['신부','조민희','010-0000-0000'],['신부 아버지','조OO','010-0000-0000'],['신부 어머니','OOO','010-0000-0000']],
  photos:6};
 const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -267,7 +276,7 @@ $('grid').innerHTML=g;
 const tick=()=>{let ms=d-new Date();if(ms<0)ms=0;
  const D=Math.floor(ms/864e5),H=Math.floor(ms/36e5)%24,M=Math.floor(ms/6e4)%60,S=Math.floor(ms/1e3)%60;
  $('dday').innerHTML=[[D,'일'],[H,'시간'],[M,'분'],[S,'초']].map(([v,l])=>`<div><b>${v}</b><small>${l}</small></div>`).join('');
- $('left').innerHTML=ms?`민준 <span style="color:var(--rose)">♥</span> 서연의 결혼식이 <b>${D+1}일</b> 남았습니다`:'오늘, 저희 결혼합니다'};
+ $('left').innerHTML=ms?`영욱 <span style="color:var(--rose)">♥</span> 민희의 결혼식이 <b>${D+1}일</b> 남았습니다`:'오늘, 저희 결혼합니다'};
 tick();setInterval(tick,1000);
 
 /* gallery */

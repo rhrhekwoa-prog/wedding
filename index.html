@@ -47,7 +47,8 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--rose);outline-offse
 <main>
 
 <style>
-.hero{padding:0;position:relative}
+.hero{padding:28px 0;min-height:100svh;display:flex;align-items:center;justify-content:center;background:var(--paper) url(img/paper.png?v=3) 0 0/320px repeat}
+.frame{position:relative;width:min(100%,calc((100svh - 56px)*2/3));box-shadow:0 10px 30px rgb(60 40 30/.12)}
 .slides{position:relative;aspect-ratio:2/3;overflow:hidden;background:#3a302e}
 .slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity 1.2s ease,transform 4s ease-out}
 .slides img.on{opacity:1;transform:scale(1)}
@@ -64,6 +65,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--rose);outline-offse
 .note{font-size:13px;color:var(--sub);background:var(--blush);padding:8px 16px;text-align:center}
 </style>
 <section class="hero">
+<div class="frame">
   <div class="slides" id="slides" aria-label="메인 사진">
     <img src="img/hero1.jpg?v=2" alt="메인 사진 1" class="on">
     <img src="img/hero2.jpg?v=2" alt="메인 사진 2" loading="lazy">
@@ -73,6 +75,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--rose);outline-offse
     <div class="hn">Youngwook &amp; Minhee</div>
     <div><div class="hd">2027.04.17</div><div class="dots" id="dots"></div></div>
   </div>
+</div>
 </section>
 
 <style>

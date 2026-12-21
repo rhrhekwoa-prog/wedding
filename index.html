@@ -193,7 +193,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--rose);outline-offse
 <style>
 .end{padding-top:0}
 .end .ph{aspect-ratio:1;border-radius:50%;width:180px;margin:0 auto 28px}
-.end p{font:400 16px/2 "Gowun Batang",serif;margin:0 0 28px}
+.end p{font:400 16px/2 "Gowun Batang",serif;margin:0}
 .share{display:flex;justify-content:center;gap:8px}
 .share button{border:0;background:var(--rose);color:#fff;border-radius:999px;padding:13px 26px;font-size:15px}
 footer{padding:28px;text-align:center;font-size:13px;color:var(--sub);border-top:1px solid var(--line)}
@@ -201,7 +201,6 @@ footer{padding:28px;text-align:center;font-size:13px;color:var(--sub);border-top
 <section class="end">
   <div class="ph"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m3 18 5-5 4 4 3-3 6 6"/></svg>마무리 사진</span></div>
   <p>함께해 주시는 모든 분들께<br>진심으로 감사드립니다.</p>
-  <div class="share"><button id="copyLink">청첩장 링크 복사</button></div>
 </section>
 <style>
 .gb{background:var(--blush)}
@@ -320,7 +319,6 @@ const dlg=$('dlg');
 $('openContact').addEventListener('click',()=>{try{dlg.showModal()}catch(e){dlg.setAttribute('open','')}});
 $('closeDlg').addEventListener('click',()=>dlg.close());
 
-$('copyLink').addEventListener('click',()=>copy(location.href,'청첩장 링크를 복사했어요'));
 
 /* guestbook: 구글 Apps Script 웹앱 주소를 아래 따옴표 안에 넣으면 실제 방명록이 작동합니다 */
 const GUESTBOOK_URL='https://script.google.com/macros/s/AKfycbxez26goTBNu8gyVoUXorTCrGrtIlcueYGX1g7zvHydc4epzmfWoaRT3GxCPE7NpgK_/exec';

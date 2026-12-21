@@ -55,12 +55,15 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--rose);outline-offse
 .hn{font:500 16px/1 "Cormorant Garamond",serif;letter-spacing:.32em;text-transform:uppercase;padding-left:.32em}
 .tw{width:min(86%,360px);overflow:visible}
 .tw text{font-family:Sacramento,cursive;fill:#fff;fill-opacity:0;stroke:#fff;stroke-width:.7;stroke-dasharray:900;stroke-dashoffset:900}
-.tw .w1{font-size:118px}.tw .w2{font-size:132px}
+.tw .w1{font-size:112px}.tw .w2{font-size:116px}
 .tw rect{transform-box:fill-box;transform-origin:left;transform:scaleX(0)}
 .go .tw .m1{animation:wipe 1.4s .3s cubic-bezier(.45,.05,.4,1) forwards}.go .tw .m2{animation:wipe 2s 1.4s cubic-bezier(.45,.05,.4,1) forwards}
 .go .tw .w1{animation:draw 1.6s .3s ease-out forwards,ink .8s 1.4s ease forwards}.go .tw .w2{animation:draw 2.2s 1.4s ease-out forwards,ink .9s 3s ease forwards}
 @keyframes wipe{to{transform:scaleX(1)}}@keyframes draw{to{stroke-dashoffset:0}}@keyframes ink{to{fill-opacity:1;stroke-width:0}}
 .hd{font:500 17px/1 "Cormorant Garamond",serif;letter-spacing:.3em;padding-left:.3em}
+.dots{display:flex;justify-content:center;gap:7px}
+.dots button{width:7px;height:7px;padding:0;border:0;border-radius:99px;background:rgb(255 255 255/.5);transition:width .4s,background .4s}
+.dots button.on{width:20px;background:#fff}
 .hv .dots{pointer-events:auto;margin:14px 0 0}
 .js .hn,.js .hd,.js .hv .dots{opacity:0;transform:translateY(10px)}
 .go .hn{animation:up 1.2s .1s cubic-bezier(.2,.7,.2,1) forwards}.go .hd,.go .hv .dots{animation:up 1.2s 3.3s cubic-bezier(.2,.7,.2,1) forwards}
@@ -76,11 +79,11 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--rose);outline-offse
     <div class="hn">Youngwook &amp; Minhee</div>
     <svg class="tw" viewBox="0 0 400 330" role="img" aria-label="The Wedding">
       <defs>
-        <mask id="mk1"><rect class="m1" x="40" y="10" width="260" height="160" fill="#fff"/></mask>
-        <mask id="mk2"><rect class="m2" x="0" y="130" width="400" height="200" fill="#fff"/></mask>
+        <mask id="mk1" maskUnits="userSpaceOnUse" x="-200" y="-100" width="800" height="600"><rect class="m1" x="20" y="0" width="300" height="175" fill="#fff"/></mask>
+        <mask id="mk2" maskUnits="userSpaceOnUse" x="-200" y="-100" width="800" height="600"><rect class="m2" x="-40" y="140" width="480" height="230" fill="#fff"/></mask>
       </defs>
       <text class="w1" x="88" y="128" mask="url(#mk1)">The</text>
-      <text class="w2" x="200" y="262" text-anchor="middle" transform="rotate(-6 200 240)" mask="url(#mk2)">Wedding</text>
+      <text class="w2" x="206" y="250" text-anchor="middle" transform="rotate(-6 200 240)" mask="url(#mk2)">Wedding</text>
     </svg>
     <div><div class="hd">2027.04.17</div><div class="dots" id="dots"></div></div>
   </div>

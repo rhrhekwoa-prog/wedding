@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <script>document.documentElement.classList.add("js")</script>
+<meta name="color-scheme" content="light only">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>서영욱 ♥ 조민희 결혼합니다</title>
 <meta name="claude:search" content="A Korean mobile wedding invitation page with a full-screen main photo, greeting, calendar with a D-day countdown, photo gallery, venue directions with map links, copyable gift account numbers, and a guestbook where visitors leave congratulation messages. Minimal white and dusty-rose design with Korean serif type. Also known as a wedding e-invite or digital invitation card.">
@@ -19,8 +20,8 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#efece8,#121110);--card:light-dark(#fffdfb,#1c1a19);--ink:light-dark(#2b2826,#eee9e4);--sub:light-dark(#77706b,#a8a09a);--line:light-dark(#ebe5df,#2e2a28);--rose:light-dark(#c4737f,#e39aa5);--blush:light-dark(#f6e9e8,#2a2022);--sage:light-dark(#8e9c8a,#9fb09b);--paper:light-dark(#fdfcfa,#1c1a19);--tone:light-dark(#f6f4f0,#221f1d);--box:light-dark(rgb(246 233 232/.5),rgb(52 40 42/.55))}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:light-dark(#efece8,#121110);--card:light-dark(#fffdfb,#1c1a19);--ink:light-dark(#2b2826,#eee9e4);--sub:light-dark(#77706b,#a8a09a);--line:light-dark(#ebe5df,#2e2a28);--rose:light-dark(#c4737f,#e39aa5);--blush:light-dark(#f6e9e8,#2a2022);--sage:light-dark(#8e9c8a,#9fb09b);--paper:light-dark(#fdfcfa,#1c1a19);--tone:light-dark(#f6f4f0,#221f1d);--box:light-dark(rgb(246 233 232/.5),rgb(52 40 42/.55))}
+:root,:root[data-theme]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.75 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -53,7 +54,6 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--rose);outline-offse
 .slides::after{content:"";position:absolute;inset:0;background:linear-gradient(rgb(0 0 0/.32),transparent 24%,transparent 62%,rgb(0 0 0/.38))}
 .hv{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:max(34px,env(safe-area-inset-top)) 20px 30px;color:#fff;text-align:center;pointer-events:none;text-shadow:0 1px 12px rgb(0 0 0/.25)}
 .hn{font:500 16px/1 "Cormorant Garamond",serif;letter-spacing:.32em;text-transform:uppercase;padding-left:.32em}
-.go .go 
 .hd{font:500 17px/1 "Cormorant Garamond",serif;letter-spacing:.3em;padding-left:.3em}
 .dots{display:flex;justify-content:center;gap:7px}
 .dots button{width:7px;height:7px;padding:0;border:0;border-radius:99px;background:rgb(255 255 255/.5);transition:width .4s,background .4s}

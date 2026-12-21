@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>모바일 청첩장</title>
+<meta name="claude:search" content="A Korean mobile wedding invitation page with a full-screen main photo, greeting, calendar with a D-day countdown, photo gallery, venue directions with map links, copyable gift account numbers, and a guestbook where visitors leave congratulation messages. Minimal white and dusty-rose design with Korean serif type. Also known as a wedding e-invite or digital invitation card.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#efece8,#121110);--card:light-dark(#fffdfb,#1c1a19);--ink:light-dark(#2b2826,#eee9e4);--sub:light-dark(#77706b,#a8a09a);--line:light-dark(#ebe5df,#2e2a28);--rose:light-dark(#c4737f,#e39aa5);--blush:light-dark(#f6e9e8,#2a2022);--sage:light-dark(#8e9c8a,#9fb09b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.75 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+main{max-width:460px;margin:0 auto;background:var(--card);min-height:100vh;box-shadow:0 0 60px rgb(0 0 0/.06)}
+section{padding:72px 28px;text-align:center}
+h2{font:700 22px/1.3 "Gowun Batang",serif;margin:6px 0 28px;letter-spacing:.02em}
+.en{font:italic 500 17px/1 "Cormorant Garamond",serif;color:var(--rose);letter-spacing:.08em}
+.ph{position:relative;display:grid;place-items:center;background:linear-gradient(160deg,var(--blush),light-dark(#e9dcd6,#241d1d));color:var(--sub);font-size:13px;overflow:hidden}
+.ph svg{width:42px;height:42px;opacity:.55;margin-bottom:6px}
+.ph span{display:flex;flex-direction:column;align-items:center}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+.hero{padding:0;position:relative}
+.hero .ph{height:min(78vh,640px);border-radius:0}
+.hero .cap{position:absolute;inset:auto 0 0;padding:48px 24px 32px;background:linear-gradient(transparent,rgb(0 0 0/.42));color:#fff}
+.hero .date{font:500 15px/1 "Cormorant Garamond",serif;letter-spacing:.32em}
+.hero .names{font:700 32px/1.1 "Gowun Batang",serif;margin:14px 0 10px;letter-spacing:.04em}
+.hero .names i{font:italic 500 22px "Cormorant Garamond",serif;margin:0 10px;opacity:.85}
+.hero .place{font-size:14px;opacity:.9}
+.note{font-size:13px;color:var(--sub);background:var(--blush);padding:8px 16px;text-align:center}
+</style>
+<section class="hero">
+  <div class="ph" aria-label="메인 사진 자리">
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m3 18 5-5 4 4 3-3 6 6"/></svg>메인 사진 (세로 사진 추천)</span>
+  </div>
+  <div class="cap">
+    <div class="date">2027 . 05 . 15</div>
+    <div class="names">김민준<i>&amp;</i>이서연</div>
+    <div class="place">2027년 5월 15일 토요일 오후 12시 30분 · 라온웨딩홀</div>
+  </div>
+</section>
+<div class="note">지금은 예시 정보예요. 실제 정보와 사진으로 바꿔드릴게요.</div>
+
+<style>
+.greet p{font:400 16px/2.05 "Gowun Batang",serif;margin:0}
+.parents{margin-top:44px;display:grid;gap:10px;font-size:16px}
+.parents b{font-weight:700}
+.parents small{color:var(--sub);font-size:14px;margin:0 6px}
+.contact{margin-top:28px;border:1px solid var(--line);background:none;border-radius:999px;padding:12px 28px;font-size:14px}
+</style>
+<section class="greet">
+  <div class="en">Invitation</div>
+  <h2>소중한 분들을 초대합니다</h2>
+  <p>서로 다른 길을 걸어온 두 사람이<br>이제 같은 길을 함께 걸어가려 합니다.<br><br>저희의 새로운 시작을<br>따뜻한 마음으로 축복해 주시면<br>더없는 기쁨으로 간직하겠습니다.</p>
+  <div class="parents">
+    <div>김OO · 박OO <small>의 아들</small> <b>민준</b></div>
+    <div>이OO · 최OO <small>의 딸</small> <b>서연</b></div>
+  </div>
+  <button class="contact" id="openContact">연락하기</button>
+</section>
+
+<style>
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:8px}
+.duo .ph{aspect-ratio:3/4;border-radius:14px}
+.duo p{margin:12px 0 0;font-size:15px}
+.duo p b{font-family:"Gowun Batang",serif}
+.duo p small{display:block;color:var(--sub);font-size:13px}
+</style>
+<section style="padding-top:0">
+  <div class="duo">
+    <div><div class="ph"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>신랑 사진</span></div><p><small>신랑</small><b>김민준</b></p></div>
+    <div><div class="ph"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>신부 사진</span></div><p><small>신부</small><b>이서연</b></p></div>
+  </div>
+</section>
+
+<style>
+.cal{background:var(--blush);}
+.when{font:700 18px/1.5 "Gowun Batang",serif;margin-bottom:4px}
+.when+div{color:var(--sub);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px 0;margin:28px 0 6px;padding:20px 8px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:14px}
+.grid span{height:38px;display:grid;place-items:center}
+.grid .h{color:var(--sub);font-size:13px}
+.grid .sun{color:var(--rose)}
+.grid .day{background:var(--rose);color:#fff;border-radius:50%;width:38px;margin:0 auto;font-weight:700}
+.dday{margin-top:28px;display:flex;justify-content:center;gap:10px}
+.dday div{background:var(--card);border-radius:12px;width:64px;padding:10px 0}
+.dday b{display:block;font:500 26px/1.1 "Cormorant Garamond",serif}
+.dday small{font-size:13px;color:var(--sub)}
+.left{margin-top:20px;font-size:15px}
+.left b{color:var(--rose)}
+</style>
+<section class="cal">
+  <div class="en">Wedding Day</div>
+  <h2 style="margin-bottom:16px">예식 일시</h2>
+  <div class="when">2027년 5월 15일 토요일 오후 12시 30분</div>
+  <div>Saturday, May 15, 2027 · PM 12:30</div>
+  <div class="grid" id="grid"></div>
+  <div class="dday" id="dday"></div>
+  <div class="left" id="left"></div>
+</section>
+
+<style>
+.gal{padding-inline:0}
+.track{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 28px;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.track .ph{flex:0 0 78%;aspect-ratio:4/5;border-radius:16px;scroll-snap-align:center}
+.nav{display:flex;justify-content:center;align-items:center;gap:16px;margin-top:18px;font-size:14px;color:var(--sub)}
+.nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);font-size:18px}
+</style>
+<section class="gal">
+  <div class="en">Gallery</div>
+  <h2>우리의 순간</h2>
+  <div class="track" id="track"></div>
+  <div class="nav"><button id="prev" aria-label="이전 사진">‹</button><span id="count">1 / 6</span><button id="next" aria-label="다음 사진">›</button></div>
+</section>
+
+<style>
+.loc{background:var(--blush)}
+.venue{font:700 19px/1.4 "Gowun Batang",serif}
+.addr{color:var(--sub);font-size:15px;margin:4px 0 22px}
+.map{height:200px;border-radius:16px}
+.maps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0 32px}
+.maps a,.maps button{display:block;padding:12px 4px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14px}
+.way{text-align:left;display:grid;gap:18px}
+.way div{background:var(--card);border-radius:14px;padding:16px 18px}
+.way b{display:block;color:var(--rose);font-size:14px;margin-bottom:4px}
+.way p{margin:0;font-size:15px;line-height:1.65}
+</style>
+<section class="loc">
+  <div class="en">Location</div>
+  <h2>오시는 길</h2>
+  <div class="venue">라온웨딩홀 3층 그랜드홀</div>
+  <div class="addr">서울특별시 OO구 OO로 123<br>Tel. 02-000-0000</div>
+  <div class="ph map"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>약도 이미지 자리</span></div>
+  <div class="maps">
+    <a id="naver" href="#" target="_blank" rel="noopener">네이버지도</a>
+    <a id="kakao" href="#" target="_blank" rel="noopener">카카오맵</a>
+    <button id="copyAddr">주소 복사</button>
+  </div>
+  <div class="way">
+    <div><b>지하철</b><p>O호선 OO역 3번 출구에서 도보 5분</p></div>
+    <div><b>버스</b><p>OO역 정류장 하차 · 간선 000, 지선 0000</p></div>
+    <div><b>주차</b><p>건물 내 지하주차장 2시간 무료 · 안내데스크에서 주차권 수령</p></div>
+  </div>
+</section>
+
+<style>
+.acc{display:grid;gap:12px;text-align:left}
+.acc details{border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.acc summary{list-style:none;padding:16px 18px;font-weight:600;display:flex;justify-content:space-between;cursor:pointer;min-height:44px}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary::after{content:"+";color:var(--sub);font-size:20px;line-height:1}
+.acc details[open] summary::after{content:"−"}
+.acc .row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 18px;border-top:1px solid var(--line);background:var(--blush)}
+.acc .row div{font-size:14px;line-height:1.5}
+.acc .row small{color:var(--sub);display:block;font-size:13px}
+.acc .row button{flex:none;border:1px solid var(--line);background:var(--card);border-radius:8px;padding:8px 12px;font-size:13px;min-height:40px}
+.gift p{color:var(--sub);font-size:15px;margin:-12px 0 28px}
+</style>
+<section class="gift">
+  <div class="en">With Heart</div>
+  <h2>마음 전하실 곳</h2>
+  <p>참석이 어려우신 분들을 위해 적어두었습니다.<br>너그러운 마음으로 양해 부탁드립니다.</p>
+  <div class="acc" id="acc"></div>
+</section>
+
+<style>
+.end{padding-top:0}
+.end .ph{aspect-ratio:1;border-radius:50%;width:180px;margin:0 auto 28px}
+.end p{font:400 16px/2 "Gowun Batang",serif;margin:0 0 28px}
+.share{display:flex;justify-content:center;gap:8px}
+.share button{border:0;background:var(--rose);color:#fff;border-radius:999px;padding:13px 26px;font-size:15px}
+footer{padding:28px;text-align:center;font-size:13px;color:var(--sub);border-top:1px solid var(--line)}
+</style>
+<section class="end">
+  <div class="ph"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m3 18 5-5 4 4 3-3 6 6"/></svg>마무리 사진</span></div>
+  <p>함께해 주시는 모든 분들께<br>진심으로 감사드립니다.</p>
+  <div class="share"><button id="copyLink">청첩장 링크 복사</button></div>
+</section>
+<style>
+.gb{background:var(--blush)}
+.gb>p{color:var(--sub);font-size:15px;margin:-12px 0 24px}
+.gb form{display:grid;gap:10px;text-align:left;background:var(--card);border-radius:16px;padding:18px}
+.gb input,.gb textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.gb textarea{min-height:96px;resize:vertical}
+.gb input:focus,.gb textarea:focus{outline:2px solid var(--rose);outline-offset:1px}
+.gb .cnt{font-size:13px;color:var(--sub);text-align:right;margin-top:-6px}
+.gb .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.gb form button{border:0;background:var(--rose);color:#fff;border-radius:10px;padding:13px;font-size:15px;min-height:46px}
+.gb form button:disabled{opacity:.6}
+.msgs{display:grid;gap:10px;margin-top:24px;text-align:left}
+.msg{background:var(--card);border-radius:14px;padding:16px 18px}
+.msg .top{display:flex;justify-content:space-between;gap:8px;font-size:14px;margin-bottom:6px}
+.msg .top b{font-weight:600}
+.msg .top span{color:var(--sub);font-size:13px}
+.msg p{margin:0;font-size:15px;line-height:1.7;white-space:pre-wrap;overflow-wrap:anywhere}
+.gb .more{margin-top:14px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:11px 26px;font-size:14px}
+.gb .state{color:var(--sub);font-size:14px;margin-top:20px}
+</style>
+<section class="gb">
+  <div class="en">Guestbook</div>
+  <h2>축하 메시지</h2>
+  <p>두 사람에게 따뜻한 한마디를 남겨주세요.</p>
+  <form id="gbForm" autocomplete="off">
+    <input id="gbName" maxlength="20" placeholder="이름" aria-label="이름" required>
+    <textarea id="gbMsg" maxlength="300" placeholder="축하 메시지를 남겨주세요" aria-label="축하 메시지" required></textarea>
+    <div class="cnt"><span id="gbCnt">0</span> / 300</div>
+    <input class="hp" id="gbHp" tabindex="-1" aria-hidden="true">
+    <button id="gbBtn">메시지 남기기</button>
+  </form>
+  <div class="state" id="gbState"></div>
+  <div class="msgs" id="gbList"></div>
+  <button class="more" id="gbMore" hidden>더보기</button>
+</section>
+<footer>민준 &amp; 서연 · 2027.05.15</footer>
+</main>
+
+<style>
+.toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#2b2826;color:#fff;padding:12px 20px;border-radius:999px;font-size:14px;opacity:0;transition:.25s;pointer-events:none;z-index:9}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+dialog{border:0;border-radius:20px;padding:24px;width:min(340px,90vw);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgb(0 0 0/.4)}
+dialog h3{margin:0 0 16px;font:700 18px "Gowun Batang",serif;text-align:center}
+dialog .p{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-top:1px solid var(--line);font-size:15px}
+dialog .p small{color:var(--sub);margin-right:8px}
+dialog .p span{color:var(--sub);font-size:14px}
+dialog .close{margin-top:16px;width:100%;border:0;border-radius:12px;background:var(--blush);padding:12px}
+</style>
+<div class="toast" id="toast" role="status"></div>
+<dialog id="dlg">
+  <h3>연락하기</h3>
+  <div id="people"></div>
+  <button class="close" id="closeDlg">닫기</button>
+</dialog>
+
+<script>
+{
+const W={date:new Date(2027,4,15,12,30),venue:'라온웨딩홀',addr:'서울특별시 OO구 OO로 123',
+ accounts:{'신랑측 계좌번호':[['신랑','김민준','OO은행','000-0000-0000-00'],['신랑 아버지','김OO','OO은행','000-000000-00-000'],['신랑 어머니','박OO','OO은행','0000-000-000000']],
+           '신부측 계좌번호':[['신부','이서연','OO은행','000-0000-0000-00'],['신부 아버지','이OO','OO은행','000-000000-00-000'],['신부 어머니','최OO','OO은행','0000-000-000000']]},
+ people:[['신랑','김민준','010-0000-0000'],['신랑 아버지','김OO','010-0000-0000'],['신랑 어머니','박OO','010-0000-0000'],['신부','이서연','010-0000-0000'],['신부 아버지','이OO','010-0000-0000'],['신부 어머니','최OO','010-0000-0000']],
+ photos:6};
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const t=$('toast');let tt;
+const toast=m=>{t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),1800)};
+const copy=async(s,m)=>{try{await navigator.clipboard.writeText(s);toast(m)}catch(e){toast('복사가 안 돼요. 길게 눌러 복사해 주세요')}};
+
+/* calendar */
+const d=W.date,y=d.getFullYear(),mo=d.getMonth(),first=new Date(y,mo,1).getDay(),days=new Date(y,mo+1,0).getDate();
+let g=['일','월','화','수','목','금','토'].map((h,i)=>`<span class="h${i?'':' sun'}">${h}</span>`).join('');
+g+='<span></span>'.repeat(first);
+for(let i=1;i<=days;i++){const w=(first+i-1)%7;g+=`<span class="${i===d.getDate()?'day':w===0?'sun':''}">${i}</span>`}
+$('grid').innerHTML=g;
+
+/* d-day */
+const tick=()=>{let ms=d-new Date();if(ms<0)ms=0;
+ const D=Math.floor(ms/864e5),H=Math.floor(ms/36e5)%24,M=Math.floor(ms/6e4)%60,S=Math.floor(ms/1e3)%60;
+ $('dday').innerHTML=[[D,'일'],[H,'시간'],[M,'분'],[S,'초']].map(([v,l])=>`<div><b>${v}</b><small>${l}</small></div>`).join('');
+ $('left').innerHTML=ms?`민준 <span style="color:var(--rose)">♥</span> 서연의 결혼식이 <b>${D+1}일</b> 남았습니다`:'오늘, 저희 결혼합니다'};
+tick();setInterval(tick,1000);
+
+/* gallery */
+const tr=$('track');
+tr.innerHTML=Array.from({length:W.photos},(_,i)=>`<div class="ph"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m3 18 5-5 4 4 3-3 6 6"/></svg>사진 ${i+1}</span></div>`).join('');
+const items=[...tr.children];let cur=0;
+const go=i=>{cur=Math.max(0,Math.min(items.length-1,i));items[cur].scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'})};
+$('prev').addEventListener('click',()=>go(cur-1));$('next').addEventListener('click',()=>go(cur+1));
+tr.addEventListener('scroll',()=>{const c=tr.scrollLeft+tr.clientWidth/2;let b=0,bd=1e9;items.forEach((el,i)=>{const m=el.offsetLeft+el.offsetWidth/2,dd=Math.abs(m-c);if(dd<bd){bd=dd;b=i}});cur=b;$('count').textContent=`${b+1} / ${items.length}`},{passive:true});
+tr.tabIndex=0;tr.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(cur-1);if(e.key==='ArrowRight')go(cur+1)});
+
+/* map */
+const q=encodeURIComponent(W.venue);
+$('naver').href='https://map.naver.com/p/search/'+q;
+$('kakao').href='https://map.kakao.com/link/search/'+q;
+$('copyAddr').addEventListener('click',()=>copy(W.addr,'주소를 복사했어요'));
+
+/* accounts */
+$('acc').innerHTML=Object.entries(W.accounts).map(([k,list])=>`<details><summary>${esc(k)}</summary>${list.map(([r,n,b,a])=>`<div class="row"><div><small>${esc(r)} ${esc(n)}</small>${esc(b)} ${esc(a)}</div><button data-a="${esc(b+' '+a)}">복사</button></div>`).join('')}</details>`).join('');
+$('acc').addEventListener('click',e=>{const b=e.target.closest('button[data-a]');if(b)copy(b.dataset.a,'계좌번호를 복사했어요')});
+
+/* contact */
+$('people').innerHTML=W.people.map(([r,n,p])=>`<div class="p"><div><small>${esc(r)}</small>${esc(n)}</div><span>${esc(p)}</span></div>`).join('');
+const dlg=$('dlg');
+$('openContact').addEventListener('click',()=>{try{dlg.showModal()}catch(e){dlg.setAttribute('open','')}});
+$('closeDlg').addEventListener('click',()=>dlg.close());
+
+$('copyLink').addEventListener('click',()=>copy(location.href,'청첩장 링크를 복사했어요'));
+
+/* guestbook: 구글 Apps Script 웹앱 주소를 아래 따옴표 안에 넣으면 실제 방명록이 작동합니다 */
+const GUESTBOOK_URL='https://script.google.com/macros/s/AKfycbxez26goTBNu8gyVoUXorTCrGrtIlcueYGX1g7zvHydc4epzmfWoaRT3GxCPE7NpgK_/exec';
+const SAMPLE=[{n:'지은',m:'두 사람 정말 축하해요! 늘 지금처럼 웃으면서 행복하게 살아요 :)',t:Date.now()-864e5},{n:'민수',m:'드디어 간다! 결혼 진심으로 축하한다. 식장에서 보자',t:Date.now()-2*864e5},{n:'하늘',m:'예쁜 사랑 오래오래 하세요. 축하드려요!',t:Date.now()-3*864e5}];
+let all=[],shown=5;
+const fmt=t=>{const x=new Date(t);return `${x.getFullYear()}.${String(x.getMonth()+1).padStart(2,'0')}.${String(x.getDate()).padStart(2,'0')}`};
+const draw=()=>{
+  $('gbList').innerHTML=all.slice(0,shown).map(e=>`<div class="msg"><div class="top"><b>${esc(e.n)}</b><span>${esc(fmt(e.t))}</span></div><p>${esc(e.m)}</p></div>`).join('');
+  $('gbMore').hidden=all.length<=shown;
+};
+const load=async()=>{
+  if(!GUESTBOOK_URL){all=SAMPLE;$('gbState').textContent='예시 메시지예요. 청첩장을 올린 뒤에는 실제 메시지가 보여요.';draw();return}
+  $('gbState').textContent='메시지를 불러오는 중이에요';
+  try{const r=await fetch(GUESTBOOK_URL);const j=await r.json();all=Array.isArray(j.list)?j.list:[];
+    $('gbState').textContent=all.length?'':'첫 번째 축하 메시지를 남겨주세요';draw()}
+  catch(e){$('gbState').textContent='메시지를 불러오지 못했어요. 잠시 후 다시 열어주세요.'}
+};
+$('gbMore').addEventListener('click',()=>{shown+=5;draw()});
+$('gbMsg').addEventListener('input',e=>{$('gbCnt').textContent=e.target.value.length});
+$('gbForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const n=$('gbName').value.trim(),m=$('gbMsg').value.trim();
+  if(!n||!m){toast('이름과 메시지를 모두 적어주세요');return}
+  if(!GUESTBOOK_URL){toast('미리보기에서는 저장되지 않아요');return}
+  const b=$('gbBtn');b.disabled=true;b.textContent='남기는 중…';
+  try{const r=await fetch(GUESTBOOK_URL,{method:'POST',body:JSON.stringify({n,m,hp:$('gbHp').value})});const j=await r.json();
+    if(!j.ok)throw 0;
+    $('gbForm').reset();$('gbCnt').textContent='0';toast('축하 메시지를 남겼어요');shown=5;await load()}
+  catch(err){toast('저장하지 못했어요. 다시 시도해 주세요')}
+  b.disabled=false;b.textContent='메시지 남기기';
+});
+load();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#gbName,#gbMsg').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
